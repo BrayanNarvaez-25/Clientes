@@ -3,8 +3,11 @@ package com.krakedev.clientes.servicios;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.springframework.stereotype.Service;
+
 import com.krakdedev.clientes.entidades.Cliente;
 
+@Service
 public class ServicioClientes {
 	
 	private ArrayList<Cliente> clientes = new ArrayList<Cliente>();
