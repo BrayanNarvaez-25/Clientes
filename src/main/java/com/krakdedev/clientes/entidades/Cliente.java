@@ -21,9 +21,10 @@ public class Cliente {
 		this.email = email;
 	}
 
+
 	@Override
 	public String toString() {
-		return "Cliente [cedula=" + cedula + ", nombre=" + nombre + ", apellido=" + apellido + "]";
+		return "Cliente [cedula=" + cedula + ", nombre=" + nombre + ", apellido=" + apellido + ", email=" + email + "]";
 	}
 
 	public String getCedula() {
