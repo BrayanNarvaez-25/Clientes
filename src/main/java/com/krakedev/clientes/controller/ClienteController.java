@@ -19,7 +19,11 @@ import com.krakedev.clientes.servicios.ServicioClientes;
 @RequestMapping("/clientes")
 public class ClienteController {
 		
-	private final ServicioClientes servicioCLiente = new ServicioClientes();
+	private final ServicioClientes servicioCLiente;
+	
+	public ClienteController(ServicioClientes servicioCLiente) {
+		this.servicioCLiente = servicioCLiente;
+	}
 
 	@PostMapping
 	public Cliente crear(@RequestBody Cliente cliente) {
