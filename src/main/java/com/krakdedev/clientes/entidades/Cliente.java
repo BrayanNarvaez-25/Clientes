@@ -4,14 +4,21 @@ public class Cliente {
 	private String cedula;
 	private String nombre;
 	private String apellido;
+	private String email;
 	
 	public Cliente() {}
 	
 	public Cliente(String cedula, String nombre, String apellido) {
-		super();
 		this.cedula = cedula;
 		this.nombre = nombre;
 		this.apellido = apellido;
+	}
+
+	public Cliente(String cedula, String nombre, String apellido, String email) {
+		this.cedula = cedula;
+		this.nombre = nombre;
+		this.apellido = apellido;
+		this.email = email;
 	}
 
 	@Override
@@ -41,6 +48,14 @@ public class Cliente {
 
 	public void setApellido(String apellido) {
 		this.apellido = apellido;
+	}
+
+	public String getEmail() {
+		return email;
+	}
+
+	public void setEmail(String email) {
+		this.email = email;
 	}
 	
 	
